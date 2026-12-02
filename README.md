@@ -54,6 +54,7 @@ TAO: 5Dw7y4VGcrTPLfBvxopcBiZnpJWiaNHjum9fy9QDPPFDEoZG
 - [TAO Ethereum Bridge](https://taobridge.xyz/) - Community maintained bridge between Bittensor and Ethereum networks 
 - [wTAO Dune Analytics Dashboard](https://dune.com/xibumi/wtao-stats) - WrappedTAO Dashboard powered by Dune Analytics: Daily trades, volume, hourly price, wallets, whale list and top trades by volume.
 - [wTAO Chart on Dexscreener](https://dexscreener.com/ethereum/0x433a00819c771b33fa7223a5b3499b24fbcd1bbc) - wTAO (Wrapped TAO) / WETH Price/Volume Chart
+- [Iteradian](https://iteradian.com/) - Managed RPC endpoint for Bittensor (Finney): JSON-RPC over HTTPS and WebSocket, node failover, free tier.
 
 ## Exchanges
 
